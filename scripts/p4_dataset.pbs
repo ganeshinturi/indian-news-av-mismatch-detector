@@ -1,0 +1,14 @@
+#!/bin/bash
+#PBS -N p4_dataset
+#PBS -q long
+#PBS -l select=1:ncpus=48:mem=120gb
+#PBS -l walltime=06:00:00
+#PBS -j oe
+#PBS -o /home/puppala/p4.log
+cd /home/puppala
+export PATH=/home/puppala/lipguard_env/bin:$PATH
+echo "== select";  python p4_dataset.py select --target 2500
+echo "== cut";     python p4_dataset.py cut --workers 46
+echo "== fakes";   python p4_dataset.py fakes
+echo "== qa";      python p4_dataset.py qa
+echo "== all done"

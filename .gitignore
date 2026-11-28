@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.npy
+*.npz
+*.pt
+*.joblib
+*.mp4
+*.flac
+*.wav
+cookies.txt
+kaggle.json
+*.log

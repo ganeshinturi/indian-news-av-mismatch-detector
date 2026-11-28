@@ -1,0 +1,12 @@
+# Python 3.10. FFmpeg must be installed separately.
+numpy
+scipy
+joblib
+scikit-learn==1.7.2
+soundfile
+torch
+opencv-python
+mediapipe          # a release that still provides mp.solutions (0.10.x)
+transformers       # Whisper language check
+python_speech_features
+yt-dlp

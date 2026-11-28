@@ -1,0 +1,12 @@
+#!/bin/bash
+#PBS -N p3_mine
+#PBS -q long
+#PBS -l select=1:ncpus=48:mem=120gb
+#PBS -l walltime=12:00:00
+#PBS -j oe
+#PBS -o /home/puppala/p3_mine.log
+cd /home/puppala
+export PATH=/home/puppala/lipguard_env/bin:$PATH
+export OMP_NUM_THREADS=1
+export GLOG_minloglevel=2
+for l in telugu hindi tamil malayalam; do python p3_mine.py --lang $l --workers 46 --clip-sec 10 --pad-sec 1 --min-face-h 0.12 2>/dev/null | grep -E "^finished|raw files"; done

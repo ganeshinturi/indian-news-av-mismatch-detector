@@ -1,0 +1,38 @@
+{
+ "pool": {
+  "val_auc_real_vs_a1a2": 0.9807577088477573,
+  "test_auc_real_vs_a1a2": 0.9721129958953785,
+  "n_a1a2": 3767,
+  "test_auc_real_vs_a1": 0.9998227901937157,
+  "n_a1": 1884,
+  "test_auc_real_vs_a2": 0.9443884858273662,
+  "n_a2": 1883,
+  "test_auc_real_vs_a3": 0.9998885636598666,
+  "n_a3": 1498,
+  "n_real": 1887,
+  "per_language_auc_a1a2": {
+   "hindi": 0.9738815645332792,
+   "malayalam": 0.96273,
+   "tamil": 0.9711433442553078,
+   "telugu": 0.9799919678714859
+  }
+ },
+ "chan": {
+  "val_auc_real_vs_a1a2": 0.9715604117509321,
+  "test_auc_real_vs_a1a2": 0.97036914451963,
+  "n_a1a2": 3696,
+  "test_auc_real_vs_a1": 0.9998740296207855,
+  "n_a1": 1854,
+  "test_auc_real_vs_a2": 0.9406720451832877,
+  "n_a2": 1842,
+  "test_auc_real_vs_a3": NaN,
+  "n_a3": 0,
+  "n_real": 1854,
+  "per_language_auc_a1a2": {
+   "hindi": 0.9563133438220336,
+   "malayalam": 0.9583207788108357,
+   "tamil": 0.9628328402366864,
+   "telugu": 0.9911650890354188
+  }
+ }
+}
